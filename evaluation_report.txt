@@ -1,0 +1,22 @@
+
+FIELD CROP DISEASE ADVISOR
+Model Evaluation Report
+
+Dataset: PlantDoc
+Model: EfficientNet-B0
+Number of Classes: 27
+
+Test Accuracy: 55.51%
+Macro F1 Score: 0.5362
+
+Temperature: 0.9713
+Rejection Threshold: 0.2778
+
+Test Coverage: 75.00%
+Accuracy on Accepted Images: 66.67%
+Accepted Images: 177
+Rejected Images: 59
+
+Limitation:
+The model has not reached the proposed 80% accuracy target.
+Further improvement and testing are required.

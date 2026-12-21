@@ -1,0 +1,2 @@
+Temperature: 0.9713107943534851
+Rejection Threshold: 0.2777598798274994

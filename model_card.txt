@@ -1,0 +1,46 @@
+
+MODEL CARD
+==========
+
+Project Name:
+Field Crop Disease Advisor that can say Not Sure
+
+Model:
+EfficientNet-B0 (Transfer Learning)
+
+Dataset:
+PlantDoc
+
+Number of Classes:
+27
+
+Input:
+Leaf images resized to 224 x 224 pixels.
+
+Preprocessing:
+- Resize images
+- Normalize images
+- Random horizontal flip and rotation during training
+
+Calibration:
+Temperature Scaling
+
+Uncertainty Handling:
+- Reject low-confidence predictions.
+- Reject blurry images.
+- Return "Not Sure" when the rejection conditions are met.
+
+Evaluation Results:
+Test Accuracy: 55.51%
+Macro F1 Score: 0.5362
+Test Coverage: 75.00%
+Accuracy on Accepted Images: 66.67%
+
+Limitations:
+- The proposed 80% accuracy target was not achieved.
+- PlantDoc contains noisy and variable-quality images.
+- Unknown-plant rejection requires further testing.
+- This model is not a substitute for agronomic advice.
+
+Intended Use:
+Educational demonstration of crop disease image classification.
